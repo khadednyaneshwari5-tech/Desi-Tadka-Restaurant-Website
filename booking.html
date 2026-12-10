@@ -1,0 +1,129 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Desi Tadka | Booking</title>
+
+  <!-- Google Font -->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;600;700&display=swap" rel="stylesheet">
+
+  <!-- CSS -->
+  <link rel="stylesheet" href="style.css" />
+
+  <!-- Font Awesome -->
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css">
+</head>
+
+<body>
+
+  <!-- ===== NAVBAR ===== -->
+  <header class="header">
+    <div class="logo">
+      <i class="fa-solid fa-bowl-food"></i>
+      <h2>Desi <span>Tadka</span></h2>
+    </div>
+
+    <nav class="navbar">
+      <a href="index.html">Home</a>
+      <a href="menu.html">Menu</a>
+      <a href="about.html">About</a>
+      <a href="gallery.html">Gallery</a>
+      <a href="booking.html" class="active">Booking</a>
+      <a href="contact.html">Contact</a>
+    </nav>
+
+    <a href="booking.html" class="btn-nav">Book Table</a>
+  </header>
+
+  <!-- ===== BOOKING HERO ===== -->
+  <section class="menu-hero">
+    <h1>Book Your Table</h1>
+    <p>Reserve Your Seat & Enjoy Delicious Food</p>
+  </section>
+
+  <!-- ===== BOOKING SECTION ===== -->
+  <section class="booking-section">
+    <div class="booking-box">
+
+      <div class="booking-left">
+        <h2>Table Reservation</h2>
+        <p>Fill the form and book your table easily.</p>
+
+        <form class="booking-form">
+          <input type="text" placeholder="Enter Your Name" required>
+          <input type="tel" placeholder="Enter Mobile Number" required>
+          <input type="email" placeholder="Enter Email" required>
+
+          <div class="row">
+            <input type="date" required>
+            <input type="time" required>
+          </div>
+
+          <select required>
+            <option value="">Select Guests</option>
+            <option>1 Person</option>
+            <option>2 Persons</option>
+            <option>3 Persons</option>
+            <option>4 Persons</option>
+            <option>5 Persons</option>
+            <option>6+ Persons</option>
+          </select>
+
+          <textarea placeholder="Any Special Request?" rows="4"></textarea>
+
+          <button type="submit" class="btn-primary">Book Now</button>
+        </form>
+      </div>
+
+      <div class="booking-right">
+        <h2>Opening Hours</h2>
+
+        <div class="timing-box">
+          <p><b>Monday - Friday:</b> 10:00 AM - 11:00 PM</p>
+          <p><b>Saturday:</b> 10:00 AM - 12:00 AM</p>
+          <p><b>Sunday:</b> 09:00 AM - 12:00 AM</p>
+        </div>
+
+        <h3>Special Offers</h3>
+        <p>🎉 Flat 20% Off on Family Dinner</p>
+        <p>🍕 Buy 1 Get 1 Free Pizza (Weekend)</p>
+        <p>🥤 Free Mocktail on Orders above ₹499</p>
+
+        <img src="./RestorantImges/booking.jpg" alt="Booking Image">
+      </div>
+
+    </div>
+  </section>
+
+  <!-- ===== FOOTER ===== -->
+  <footer class="footer">
+    <div class="footer-box">
+      <h2>Desi <span>Tadka</span></h2>
+      <p>Authentic Indian Food with Real Taste.</p>
+    </div>
+
+    <div class="footer-box">
+      <h3>Quick Links</h3>
+      <a href="index.html">Home</a>
+      <a href="menu.html">Menu</a>
+      <a href="gallery.html">Gallery</a>
+      <a href="contact.html">Contact</a>
+    </div>
+
+    <div class="footer-box">
+      <h3>Contact</h3>
+      <p><i class="fa-solid fa-location-dot"></i> Ratnagiri, Maharashtra</p>
+      <p><i class="fa-solid fa-phone"></i> +91 98765 43210</p>
+      <p><i class="fa-solid fa-envelope"></i> desitadka@gmail.com</p>
+    </div>
+  </footer>
+
+  <div class="footer-bottom">
+    <p>© 2026 Desi Tadka | All Rights Reserved</p>
+  </div>
+
+</body>
+</html>
